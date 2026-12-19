@@ -1,7 +1,7 @@
 # Copyright (C) 2026 The ValkyOS Project
 # SPDX-License-Identifier: Apache-2.0
 
-VALKYOS_VERSION := 1.0
+VALKYOS_VERSION := 1.1
 VALKYOS_BUILD_TYPE ?= UNOFFICIAL
 VALKYOS_BUILD_DATE := $(shell date -u +%Y%m%d)
 VALKYOS_VERSION_SUFFIX := $(VALKYOS_BUILD_DATE)-$(LINEAGE_BUILD)
