@@ -54,3 +54,20 @@ TARGET_PRIVATE_RES_DIRS += $(wildcard vendor/valkyos/recovery/$(recovery_density
 # configuration), and a device tree may still set its own.
 VALKYOS_BOOTANIMATION_WIDTHS := 720 1080 1220 1440
 TARGET_BOOTANIMATION ?= vendor/valkyos/bootanimation/bootanimation-$(if $(filter $(VALKYOS_BOOTANIMATION_WIDTHS),$(TARGET_SCREEN_WIDTH)),$(TARGET_SCREEN_WIDTH),1080).zip
+
+# Atelier typefaces and selectable framework overlays.
+PRODUCT_PACKAGES += \
+    FontLatoOverlay \
+    FontRubikOverlay \
+    Lato-Regular.ttf \
+    Lato-Italic.ttf \
+    Lato-Medium.ttf \
+    Lato-MediumItalic.ttf \
+    Lato-Bold.ttf \
+    Lato-BoldItalic.ttf \
+    Rubik-Regular.ttf \
+    Rubik-Italic.ttf \
+    Rubik-Medium.ttf \
+    Rubik-MediumItalic.ttf \
+    Rubik-Bold.ttf \
+    Rubik-BoldItalic.ttf
