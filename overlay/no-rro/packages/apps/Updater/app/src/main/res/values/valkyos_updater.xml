@@ -3,11 +3,9 @@
      SPDX-FileCopyrightText: 2026 The ValkyOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<!-- ValkyOS: Updater without an update server for now. With an empty URL the
-     update check fails on the device (the app shows the check error) and no
-     request is made. LineageOS links point to the ValkyOS GitHub instead. -->
+<!-- ValkyOS OTA feed on GitHub Pages. -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="updater_server_url" translatable="false"></string>
+    <string name="updater_server_url" translatable="false">https://dvy-jp.github.io/ota/{device}.json</string>
     <string name="header_build_version" translatable="false">ValkyOS</string>
     <string name="header_download_url" translatable="false">github.com/ValkyOS</string>
     <string name="menu_downloads_url" translatable="false">https://github.com/ValkyOS</string>
