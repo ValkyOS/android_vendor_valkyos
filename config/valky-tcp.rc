@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+# The request is not persistent. system_server checks support and policy first.
+on property:sys.valky.tcp.request=cubic
+    write /proc/sys/net/ipv4/tcp_congestion_control cubic
+
+on property:sys.valky.tcp.request=bbr
+    write /proc/sys/net/ipv4/tcp_congestion_control bbr

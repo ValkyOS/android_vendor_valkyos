@@ -7,6 +7,10 @@ PRODUCT_PACKAGES += \
     ValkyOSFrameworkOverlay \
     ValkyOSLineagePlatformOverlay
 
+# Platform init handles only the two supported TCP congestion algorithms.
+PRODUCT_COPY_FILES += \
+    vendor/valkyos/config/valky-tcp.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/valky-tcp.rc
+
 # ValkyOS wallpapers (wallpaper picker category "ValkyOS").
 PRODUCT_PACKAGES += \
     ValkyOSWallpapers
